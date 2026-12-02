@@ -19,4 +19,10 @@ npm run dev
 
 Testes: `npm test`
 
+Os testes também rodam no GitHub Actions antes de cada publicação no GitHub Pages.
+
+## Limitações conhecidas
+- Não respeita a precedência de operadores: `2 + 3 × 4` é calculado na ordem digitada, como numa calculadora de mesa.
+- Sem histórico de contas.
+
 Projeto do módulo 26 do curso Full Stack Turbo (TipsCode).
